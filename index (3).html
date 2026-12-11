@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UniAssist AI</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<aside id="side">
+  <div class="logo"><span class="mark">U</span><b>UniAssist AI</b></div>
+  <nav id="nav"></nav>
+  <a class="adminlink" href="admin.html" id="adminLink"></a>
+</aside>
+<div id="main">
+  <header>
+    <button id="menuBtn" aria-label="menu">☰</button>
+    <input id="gsearch" type="search" autocomplete="off">
+    <button id="notifBtn" aria-label="notifications">🔔<i id="badge"></i></button>
+    <button id="langBtn"></button>
+    <button id="themeBtn" aria-label="theme">◐</button>
+  </header>
+  <div id="notifPanel" hidden></div>
+  <main id="view"></main>
+</div>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body></html>
